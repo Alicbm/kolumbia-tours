@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: #FBF5E6;
+    color: #1C1917;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+@layer components {
+  .label-tag {
+    @apply font-body font-semibold text-[10px] uppercase tracking-[0.2em] text-primary;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full font-body font-semibold text-sm text-white cursor-pointer transition-all duration-300;
+    background: #1B4332;
+    box-shadow: 0 4px 20px rgba(27,67,50,0.3);
+  }
+  .btn-primary:hover {
+    background: #2D6A4F;
+    box-shadow: 0 6px 28px rgba(27,67,50,0.4);
+    transform: translateY(-1px);
+  }
+
+  .btn-gold {
+    @apply inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full font-body font-semibold text-sm text-white cursor-pointer transition-all duration-300;
+    background: #D97706;
+    box-shadow: 0 4px 20px rgba(216,119,6,0.32);
+  }
+  .btn-gold:hover {
+    background: #B45309;
+    box-shadow: 0 6px 28px rgba(216,119,6,0.45);
+    transform: translateY(-1px);
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center gap-2 px-7 py-3.5 rounded-full font-body font-semibold text-sm cursor-pointer transition-all duration-200;
+    border: 1.5px solid #1B4332;
+    color: #1B4332;
+  }
+  .btn-outline:hover { background: rgba(27,67,50,0.05); }
+
+  .btn-outline-white {
+    @apply inline-flex items-center gap-2 px-7 py-3.5 rounded-full font-body font-semibold text-sm text-white cursor-pointer transition-all duration-200;
+    border: 1.5px solid rgba(255,255,255,0.5);
+  }
+  .btn-outline-white:hover { background: rgba(255,255,255,0.1); }
+
+  .card-tour {
+    @apply bg-white rounded-2xl overflow-hidden;
+    border: 1px solid rgba(27,67,50,0.08);
+    box-shadow: 0 2px 16px rgba(27,67,50,0.07);
+  }
+  .card-tour:hover {
+    box-shadow: 0 8px 36px rgba(27,67,50,0.14);
+  }
+
+  .divider-green {
+    height: 1px;
+    background: linear-gradient(to right, transparent, rgba(27,67,50,0.15), transparent);
+  }
+
+  .noise-tour {
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.03'/%3E%3C/svg%3E");
+    background-repeat: repeat;
+    background-size: 200px 200px;
+  }
+}
