@@ -135,7 +135,7 @@ export default function Footer() {
           <p className="font-body text-white/25 text-xs">
             © {new Date().getFullYear()} Kolumbia Tours — Todos los derechos reservados.
           </p>
-          <a href="https://alicbarandica.dev" target="_blank" rel="noopener noreferrer"
+          <a href="https://alicbarandicadev.vercel.app/" target="_blank" rel="noopener noreferrer"
             className="font-body text-white/25 text-[10px] transition-colors duration-300"
             onMouseEnter={e => { e.currentTarget.style.color = '#FCD34D' }}
             onMouseLeave={e => { e.currentTarget.style.color = 'rgba(255,255,255,0.25)' }}>
